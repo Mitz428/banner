@@ -562,11 +562,18 @@ img {
 }
 
 /* ==========================================
-   SECTION 5: 料金プラン（14日間無料・月額$5・年額$50）
+   SECTION 5: 料金プラン（14日間無料・開発ストア無料・月額$5・年額$50）
    ========================================== */
 .sec-pricing {
   padding: 72px 0;
   text-align: center;
+}
+.trial-banners-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 36px;
 }
 .trial-banner-top {
   display: inline-flex;
@@ -576,9 +583,29 @@ img {
   padding: 12px 28px;
   border-radius: 999px;
   box-shadow: var(--ui-shadow);
-  margin-bottom: 36px;
   border: 2px solid var(--accent-pink);
-  font-size: 1.2rem;
+  font-size: 1.15rem;
+}
+.dev-store-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  padding: 12px 26px;
+  border-radius: 999px;
+  box-shadow: var(--ui-shadow);
+  border: 2px solid var(--store-teal);
+  font-size: 1.05rem;
+  color: #0F172A;
+}
+.dev-badge {
+  background: var(--store-teal);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
 }
 .pricing-grid {
   display: grid;
@@ -641,6 +668,135 @@ img {
   font-size: 0.92rem;
 }
 
+/* ==========================================
+   SECTION 6: FAQ & AIO対策（仕様まとめテーブル）
+   ========================================== */
+.sec-faq {
+  padding: 72px 0;
+}
+.sec-faq .headline-xl,
+.sec-faq .headline-sub {
+  text-align: center;
+}
+.faq-list {
+  max-width: 880px;
+  margin: 0 auto 44px;
+  display: grid;
+  gap: 16px;
+}
+.faq-item {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: var(--ui-shadow);
+  border: 2px solid transparent;
+  transition: border-color 0.2s;
+  overflow: hidden;
+}
+.faq-item[open] {
+  border-color: var(--store-teal);
+}
+.faq-question {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 26px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+.faq-question::after {
+  content: "＋";
+  margin-left: auto;
+  font-size: 1.25rem;
+  color: var(--store-teal);
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.faq-item[open] .faq-question::after {
+  content: "ー";
+  color: var(--accent-pink);
+}
+.q-badge {
+  background: var(--accent-pink);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 4px 11px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+.faq-question h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--text-black);
+}
+.faq-answer {
+  padding: 0 26px 22px 68px;
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: #334155;
+  line-height: 1.75;
+}
+.faq-answer strong {
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.spec-summary-card {
+  max-width: 880px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 32px 36px;
+  box-shadow: var(--ui-shadow);
+  border: 2px solid #E2E8F0;
+}
+.spec-title {
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+  color: var(--text-black);
+}
+.spec-table-wrap {
+  overflow-x: auto;
+}
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  text-align: left;
+}
+.spec-table th,
+.spec-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid #E2E8F0;
+  line-height: 1.6;
+}
+.spec-table tr:last-child th,
+.spec-table tr:last-child td {
+  border-bottom: none;
+}
+.spec-table th {
+  width: 210px;
+  color: #475569;
+  font-weight: 700;
+  background: #F8FAFC;
+  border-radius: 6px 0 0 6px;
+}
+.spec-table td {
+  font-weight: 500;
+  color: #1E293B;
+}
+.spec-link {
+  color: var(--accent-pink);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
 /* フッターCTA */
 .sec-footer-cta {
   padding: 40px 0 96px;
@@ -676,5 +832,37 @@ img {
   }
   .headline-xl {
     font-size: 2.2rem;
+  }
+  .trial-banner-top,
+  .dev-store-banner {
+    border-radius: 18px;
+    padding: 14px 18px;
+    font-size: 0.95rem;
+    text-align: left;
+  }
+  .faq-question {
+    padding: 18px 20px;
+  }
+  .faq-question h3 {
+    font-size: 1rem;
+  }
+  .faq-answer {
+    padding: 0 20px 18px 20px;
+  }
+  .spec-summary-card {
+    padding: 24px 20px;
+  }
+  .spec-table th,
+  .spec-table td {
+    display: block;
+    width: 100%;
+  }
+  .spec-table th {
+    border-bottom: none;
+    padding-bottom: 4px;
+    border-radius: 6px;
+  }
+  .spec-table td {
+    padding-top: 6px;
   }
 }
