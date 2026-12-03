@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-358B2MQVRD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-358B2MQVRD');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Add a Sticky Floating Banner or Social Button on Shopify (No Code) | Floating Banner</title>
+  <meta name="description"
+    content="Step-by-step guide to adding a customizable sticky floating banner, promo widget, or transparent Instagram/WhatsApp/LINE button on Shopify without editing Liquid code. Includes page-handle targeting and free testing on Shopify Development Stores.">
+  <link rel="canonical" href="https://banner.nijineco.jp/en/guides/shopify-floating-banner/">
+  <link rel="alternate" hreflang="ja" href="https://banner.nijineco.jp/guides/shopify-line-floating-button/">
+  <link rel="alternate" hreflang="en" href="https://banner.nijineco.jp/en/guides/shopify-floating-banner/">
+  <link rel="alternate" hreflang="x-default" href="https://banner.nijineco.jp/en/guides/shopify-floating-banner/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../../../1.png">
+  <link rel="apple-touch-icon" href="../../../1.png">
+
+  <!-- OGP / Twitter Card -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://banner.nijineco.jp/en/guides/shopify-floating-banner/">
+  <meta property="og:title" content="How to Add a Sticky Floating Banner or Social Button on Shopify (No Code)">
+  <meta property="og:description"
+    content="Add a floating promo banner or transparent social icon to Shopify in minutes—zero Liquid coding required. Free on Shopify Development Stores + 14-day free trial.">
+  <meta property="og:image" content="https://banner.nijineco.jp/ogp.png">
+  <meta property="og:site_name" content="Floating Banner">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Add a Sticky Floating Banner or Social Button on Shopify (No Code)">
+  <meta name="twitter:description"
+    content="No-code guide to adding floating banners and transparent social buttons on Shopify with handle-level targeting.">
+  <meta name="twitter:image" content="https://banner.nijineco.jp/ogp.png">
+
+  <!-- Structured Data (JSON-LD: Article + HowTo + BreadcrumbList for AIO / SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Floating Banner Home",
+            "item": "https://banner.nijineco.jp/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How to Add a Sticky Floating Banner on Shopify",
+            "item": "https://banner.nijineco.jp/en/guides/shopify-floating-banner/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "How to Add a Sticky Floating Banner or Social Button on Shopify (No Code)",
+        "inLanguage": "en",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "image": "https://banner.nijineco.jp/ogp.png",
+        "author": {
+          "@type": "Organization",
+          "name": "Floating Banner"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Floating Banner",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://banner.nijineco.jp/1.png"
+          }
+        },
+        "description": "Learn how to add a sticky floating banner or transparent social icon (Instagram, WhatsApp, LINE) to your Shopify storefront without editing Liquid or CSS, including URL handle targeting."
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Add a Floating Banner on Shopify Without Code",
+        "inLanguage": "en",
+        "description": "4 simple steps to place a customizable floating banner or transparent social icon on your Shopify Online Store 2.0 theme using Floating Banner.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Install Floating Banner from the Shopify App Store",
+            "text": "Install Floating Banner from the Shopify App Store. It is completely free on Shopify Development Stores, and live stores receive a 14-day free trial."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Enable the App Embed in Shopify Theme Editor",
+            "text": "Go to Online Store > Themes > Customize, open the App embeds panel on the left sidebar, and toggle Floating Banner ON."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Upload an image, add your link, and customize style",
+            "text": "Upload a promo graphic or social icon, paste your destination URL, and customize colors, Shopify fonts, and padding. Set Background Opacity to 0% for a floating transparent PNG icon."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Choose corner position and target pages",
+            "text": "Select Bottom Right or Bottom Left, toggle which page types should display the banner, and optionally include or exclude specific pages by Shopify URL handle."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../../../style.css">
+</head>
+
+<body class="lang-en">
+
+  <!-- Header -->
+  <header class="lp-header">
+    <div class="container lp-header-inner">
+      <a href="../../" class="app-brand">
+        <img src="../../../1.png" alt="Floating Banner" class="cat-img" style="width: 40px; height: 32px;">
+        <span>Floating Banner <small class="brand-sub">message</small></span>
+      </a>
+      <div class="header-right">
+        <nav class="lang-switch" aria-label="Language switcher">
+          <a href="../../../guides/shopify-line-floating-button/" class="lang-btn" hreflang="ja" lang="ja">JP</a>
+          <a href="./" class="lang-btn is-active" aria-current="page" hreflang="en" lang="en">EN</a>
+        </nav>
+        <span class="trial-pill">🎁 14-Day Free · Free on Dev Stores</span>
+        <a href="https://apps.shopify.com/message-1?locale=en&utm_source=guide_en&utm_medium=header" class="cta-btn"
+          target="_blank" rel="noopener">
+          Try Free →
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="guide-main">
+    <article class="guide-article">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Floating Banner Home</a>
+        <span>/</span>
+        <span>Shopify Guide</span>
+      </nav>
+
+      <header class="guide-header">
+        <span class="guide-tag">Shopify Tutorial</span>
+        <h1 class="guide-title">How to Add a Sticky Floating Banner or Social Button on Shopify (No Code)</h1>
+        <p class="guide-meta">Updated: December 3, 2026 · 3 min read</p>
+      </header>
+
+      <!-- TL;DR Box for AIO & Readers -->
+      <div class="guide-summary-box">
+        <h2>Quick Answer (TL;DR)</h2>
+        <p>
+          To add a <strong>sticky floating promo banner</strong> or a <strong>transparent floating social button</strong> (Instagram, WhatsApp, LINE) to your Shopify store without touching Liquid or CSS, use an Online Store 2.0 App Embed like <strong>Floating Banner</strong>. You can customize opacity down to 0%, pick native Shopify fonts, and include/exclude specific pages by URL handle. It is <strong>free on Shopify Development Stores</strong> and includes a <strong>14-day free trial</strong> ($5/month or $50/year afterward).
+        </p>
+      </div>
+
+      <h2>1. Custom Liquid Code vs. No-Code App Embed</h2>
+      <p>
+        Store owners and agencies typically choose between hardcoding a fixed HTML/CSS element into <code>theme.liquid</code> or enabling a lightweight Shopify App Embed. Here is how both approaches compare in daily store operations:
+      </p>
+
+      <div class="spec-table-wrap guide-table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Criteria</th>
+              <th>Custom Liquid / CSS</th>
+              <th>Floating Banner (App Embed)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Setup Complexity</th>
+              <td>Requires HTML, CSS, and Liquid skills</td>
+              <td><strong>100% No-Code</strong> inside Theme Editor</td>
+            </tr>
+            <tr>
+              <th>Theme Updates</th>
+              <td>Custom snippets often break or need re-merging</td>
+              <td><strong>Update-safe</strong> via Shopify App Embeds</td>
+            </tr>
+            <tr>
+              <th>Page Targeting</th>
+              <td>Manual Liquid conditionals for every campaign</td>
+              <td><strong>Page-type toggles + URL handle rules</strong></td>
+            </tr>
+            <tr>
+              <th>Transparent Icons</th>
+              <td>Manual CSS tweaks &amp; responsive debugging</td>
+              <td><strong>0%–100% opacity slider</strong> with live preview</td>
+            </tr>
+            <tr>
+              <th>Cost &amp; Staging</th>
+              <td>Developer time for every change</td>
+              <td><strong>Free on Dev Stores</strong> · 14-day trial ($5/mo or $50/yr)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. Step-by-Step: Add a Floating Banner in 3 Minutes</h2>
+      <p>
+        Follow these four steps using <a href="https://apps.shopify.com/message-1?locale=en&utm_source=guide_en&utm_medium=inline" target="_blank" rel="noopener" class="spec-link">Floating Banner</a>:
+      </p>
+
+      <ol class="guide-steps">
+        <li>
+          <h3>Step 1: Install Floating Banner from the Shopify App Store</h3>
+          <p>
+            Install the app directly onto your store. <strong>Shopify Development Stores are completely free</strong>, making it ideal for agencies and Shopify Partners prototyping client builds. Live stores start with a 14-day free trial.
+          </p>
+        </li>
+        <li>
+          <h3>Step 2: Toggle the App Embed ON in your Theme Editor</h3>
+          <p>
+            In your Shopify Admin, open <code>Online Store &gt; Themes &gt; Customize</code>. Click the <strong>App embeds</strong> icon in the left sidebar and switch <strong>Floating Banner</strong> ON.
+          </p>
+        </li>
+        <li>
+          <h3>Step 3: Add your image, text, link, and styling</h3>
+          <p>
+            Upload a promo image or brand icon, enter your message (e.g., <em>"Free Shipping Over $50!"</em>), and paste your target URL. Adjust colors, native Shopify fonts, border radius, and padding visually.
+          </p>
+        </li>
+        <li>
+          <h3>Step 4: Set corner position and page-level targeting</h3>
+          <p>
+            Pick <strong>Bottom Right</strong> or <strong>Bottom Left</strong>, toggle page types (Home, Product, Collection, Cart, Blog, etc.), and optionally enter specific URL handles to include or exclude pages. Click <strong>Save</strong> to go live.
+          </p>
+        </li>
+      </ol>
+
+      <h2>3. Two Pro Tips for Higher Conversions</h2>
+
+      <h3>1. Float a Transparent Social Icon (0% Background Opacity)</h3>
+      <p>
+        Boxy banners can clash with minimalist storefronts. Select the <strong>Image Only</strong> layout and slide <strong>Background Opacity to 0%</strong>. The background card disappears completely, letting your transparent PNG icon (Instagram, WhatsApp, LINE, or a brand mascot) float cleanly over your store.
+      </p>
+
+      <h3>2. Target Specific Product Campaigns by URL Handle</h3>
+      <p>
+        Want to highlight a bundle deal only on your bestselling product, or hide the floating banner on your checkout/landing pages? Use the built-in <strong>URL handle include/exclude</strong> controls so shoppers see the right message at the exact right moment.
+      </p>
+
+      <!-- CTA Card -->
+      <div class="guide-cta-box">
+        <img src="../../../1.png" alt="Floating Banner" class="cat-img" style="width: 68px; height: 54px; margin: 0 auto 12px;">
+        <h2>Try the Interactive Demo or Install Free Today</h2>
+        <p>
+          <strong>Free on Shopify Development Stores</strong>, and a <strong>14-day free trial</strong> on live stores ($5/month or $50/year). Test every slider live on our homepage!
+        </p>
+        <div class="guide-cta-actions">
+          <a href="https://apps.shopify.com/message-1?locale=en&utm_source=guide_en&utm_medium=bottom_cta" class="cta-btn"
+            target="_blank" rel="noopener">
+            Start Free on Shopify App Store →
+          </a>
+          <a href="../../" class="cta-btn cta-teal">
+            Try Live Interactive Demo
+          </a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+</body>
+
+</html>

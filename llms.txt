@@ -1,0 +1,43 @@
+# Floating Banner (Shopify App)
+
+> Floating Banner is a lightweight, no-code Shopify app that lets merchants place customizable sticky floating banners (with images, text, and clickable links) anywhere on their storefront—supporting transparent backgrounds, native Shopify fonts, and pinpoint URL handle targeting.
+
+## Official URLs
+- English Landing Page: https://banner.nijineco.jp/en/
+- Japanese Landing Page: https://banner.nijineco.jp/
+- English Tutorial Guide (No-Code Floating Banner & Social Button): https://banner.nijineco.jp/en/guides/shopify-floating-banner/
+- Japanese Tutorial Guide (LINE / Instagram 追従ボタン設置ガイド): https://banner.nijineco.jp/guides/shopify-line-floating-button/
+- Shopify App Store (EN): https://apps.shopify.com/message-1?locale=en
+- Shopify App Store (JA): https://apps.shopify.com/message-1?locale=ja
+
+## Pricing & Free Trial
+- **Shopify Development Stores**: **Free ($0)** — Ideal for agencies, Shopify Partners, and pre-launch store builds.
+- **Free Trial (Live Stores)**: **14-day free trial** with full access to all features (cancel anytime during the trial for $0).
+- **Monthly Plan**: **$5 USD / month**
+- **Annual Plan**: **$50 USD / year** (~$4.16/month, saves $10 / 2 months free)
+
+## Key Features
+- **Zero-Code Setup**: Built for Shopify Online Store 2.0 App Embeds. No HTML, CSS, or Liquid editing required.
+- **5 Flexible Layouts**: Image Left / Text Right, Image Right / Text Left, Image Top / Text Bottom, Image Only, and Text Only.
+- **Transparent Backgrounds (0%–100% Opacity)**: Remove the container box completely to float PNG icons (e.g., Instagram, WhatsApp, LINE, or brand mascots) seamlessly over the store.
+- **Full Visual Customization**: Background color, text color, native Shopify font library, font size, border-radius, vertical/horizontal padding, and max image width.
+- **Smart Page Targeting**:
+  - Toggle visibility by page type: Home, Product, Collection, Cart, Static Pages, Blog/Articles, Search Results, and Other.
+  - Pinpoint **include/exclude by Shopify URL handle** (e.g., show a promo only on specific product handles, or hide on specific landing pages).
+- **Corner Positioning**: Place on Bottom-Right or Bottom-Left with a dismiss (`×`) button.
+
+## Ideal Use Cases
+- Promoting flash sales, free shipping thresholds, or discount codes across the storefront.
+- Floating social media or messaging buttons (Instagram, LINE, WhatsApp) with transparent backgrounds.
+- Targeted product-page announcements using Shopify URL handle rules.
+- Agencies and Shopify Partners testing floating banners for free on development stores before client handoff.
+
+---
+
+# Floating Banner（日本語概要）
+
+Floating Banner は、Shopify ストアの好きなページの好きな場所に、画像・テキスト・リンク付きの追従バナー（フローティングバナー）をノーコードで配置できる Shopify アプリです。
+
+- **開発ストア**: 無料（ストア構築中やクライアント提案時のテスト導入に最適）
+- **本番ストア**: 14日間無料トライアル後、月額 $5 または 年額 $50（年間 $10 / 2ヶ月分お得）
+- **主な機能**: 5種類のレイアウト、背景透過（不透明度 0%〜100%）、Shopify 内蔵フォント対応、角丸・余白（padding）調整、ページタイプ別表示 ON/OFF、特定ページ（handle）指定での表示・除外

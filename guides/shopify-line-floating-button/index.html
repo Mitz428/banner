@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-358B2MQVRD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-358B2MQVRD');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopifyの画面右下にLINE・Instagram追従ボタンをノーコードで設置する方法 | Floating Banner</title>
+  <meta name="description"
+    content="Shopifyストアの画面右下や左下に、LINE友だち追加ボタンやInstagram・セール告知の追従バナー（フローティングバナー）をノーコードで設置する方法を解説。背景透過や特定ページ（handle）での表示・非表示制御、開発ストアでの無料テスト方法まで分かります。">
+  <link rel="canonical" href="https://banner.nijineco.jp/guides/shopify-line-floating-button/">
+  <link rel="alternate" hreflang="ja" href="https://banner.nijineco.jp/guides/shopify-line-floating-button/">
+  <link rel="alternate" hreflang="en" href="https://banner.nijineco.jp/en/guides/shopify-floating-banner/">
+  <link rel="alternate" hreflang="x-default" href="https://banner.nijineco.jp/en/guides/shopify-floating-banner/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../../1.png">
+  <link rel="apple-touch-icon" href="../../1.png">
+
+  <!-- OGP / Twitter Card -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://banner.nijineco.jp/guides/shopify-line-floating-button/">
+  <meta property="og:title" content="Shopifyの画面右下にLINE・Instagram追従ボタンをノーコードで設置する方法">
+  <meta property="og:description"
+    content="コード編集なし・テーマ更新でも崩れない！ShopifyにLINE友だち追加ボタンやセール追従バナーを置く手順と背景透過のコツを解説。開発ストアは無料でお試し可能。">
+  <meta property="og:image" content="https://banner.nijineco.jp/ogp.png">
+  <meta property="og:site_name" content="Floating Banner">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shopifyの画面右下にLINE・Instagram追従ボタンをノーコードで設置する方法">
+  <meta name="twitter:description"
+    content="コード編集なしでShopifyにLINE・Instagram追従ボタンやセールバナーを配置する手順。開発ストア無料・14日間無料トライアル対応。">
+  <meta name="twitter:image" content="https://banner.nijineco.jp/ogp.png">
+
+  <!-- 構造化データ (JSON-LD: Article + HowTo + BreadcrumbList for AIO / SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Floating Banner トップ",
+            "item": "https://banner.nijineco.jp/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "ShopifyにLINE・Instagram追従ボタンを設置する方法",
+            "item": "https://banner.nijineco.jp/guides/shopify-line-floating-button/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Shopifyの画面右下にLINE・Instagram追従ボタンをノーコードで設置する方法",
+        "inLanguage": "ja",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "image": "https://banner.nijineco.jp/ogp.png",
+        "author": {
+          "@type": "Organization",
+          "name": "Floating Banner"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Floating Banner",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://banner.nijineco.jp/1.png"
+          }
+        },
+        "description": "ShopifyストアにHTML・CSS・Liquid編集なしでLINE公式アカウントやInstagramへの追従ボタン（フローティングバナー）を設置する方法、背景透過の設定、特定ページ（handle）指定のコツを解説。"
+      },
+      {
+        "@type": "HowTo",
+        "name": "Shopifyの画面右下にLINE・Instagram追従ボタンをノーコードで設置する手順",
+        "inLanguage": "ja",
+        "description": "Shopifyアプリ「Floating Banner」を使い、テーマコードを一切編集せずにLINE友だち追加ボタンや追従バナーを配置する4ステップ。",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Shopify App Storeから「Floating Banner」をインストール",
+            "text": "Shopify App StoreからFloating Bannerをインストールします。開発ストアでは無料、本番ストアでは14日間の無料トライアルで全機能をお試しいただけます。"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "テーマエディタの「アプリの埋め込み」をONにする",
+            "text": "Shopify管理画面の「オンラインストア > テーマ > カスタマイズ」を開き、左メニューの「アプリの埋め込み」からFloating Bannerを有効にします。"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "アイコン画像・リンクURL・背景不透明度（0%で透過）を設定",
+            "text": "公式からダウンロードしたLINEやInstagramのアイコン画像をアップロードし、誘導先URLを入力します。レイアウトを「画像のみ」にし、背景の不透明度を0%にすると背景枠なしでアイコンだけ浮かせて表示できます。"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "表示位置と表示ページ（ページタイプ・handle）を指定して保存",
+            "text": "表示位置（右下または左下）と表示したいページタイプ（商品ページ・ホーム等）を選択し、必要に応じて特定ページのURLハンドル（handle）で表示・除外を設定して保存します。"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="lp-header">
+    <div class="container lp-header-inner">
+      <a href="../../" class="app-brand">
+        <img src="../../1.png" alt="Floating Banner" class="cat-img" style="width: 40px; height: 32px;">
+        <span>Floating Banner <small class="brand-sub">message</small></span>
+      </a>
+      <div class="header-right">
+        <nav class="lang-switch" aria-label="言語切替">
+          <a href="./" class="lang-btn is-active" aria-current="page" hreflang="ja" lang="ja">JP</a>
+          <a href="../../en/guides/shopify-floating-banner/" class="lang-btn" hreflang="en" lang="en">EN</a>
+        </nav>
+        <span class="trial-pill">🎁 14日間無料 / 開発ストア無料</span>
+        <a href="https://apps.shopify.com/message-1?locale=ja&utm_source=guide_ja&utm_medium=header" class="cta-btn"
+          target="_blank" rel="noopener">
+          無料で試してみる →
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="guide-main">
+    <article class="guide-article">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="../../">Floating Banner トップ</a>
+        <span>/</span>
+        <span>活用ガイド</span>
+      </nav>
+
+      <header class="guide-header">
+        <span class="guide-tag">Shopify 活用ガイド</span>
+        <h1 class="guide-title">Shopifyの画面右下にLINE・Instagram追従ボタンをノーコードで設置する方法</h1>
+        <p class="guide-meta">更新日：2026年12月3日 ／ 読了目安：3分</p>
+      </header>
+
+      <!-- 結論ファースト要約ボックス（AIO最適化） -->
+      <div class="guide-summary-box">
+        <h2>この記事の結論</h2>
+        <p>
+          Shopifyストアの画面右下や左下に<strong>LINE公式アカウントの友だち追加ボタン</strong>や<strong>Instagram・セール告知の追従バナー（フローティングバナー）</strong>を設置するなら、Online Store 2.0 のアプリ埋め込みに対応したノーコードアプリ<strong>「Floating Banner」</strong>を使うのが最も安全で手軽です。Liquidコードを一切編集せず、<strong>背景透過（不透明度0%）</strong>や<strong>特定ページ（handle）での表示・除外</strong>まで数分で設定できます。<strong>開発ストアは無料</strong>、本番ストアも<strong>14日間無料トライアル</strong>付きです。
+        </p>
+      </div>
+
+      <h2>1. Liquidコード直書きとノーコードアプリの違い</h2>
+      <p>
+        Shopifyで画面右下に固定バナーを設置する方法は、大きく分けて「テーマのLiquid/CSSを直接編集する方法」と「アプリ埋め込み（App Embed）を使う方法」の2つがあります。運用面を含めて比較すると以下の通りです。
+      </p>
+
+      <div class="spec-table-wrap guide-table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>比較項目</th>
+              <th>Liquid / CSS 直書き</th>
+              <th>Floating Banner（アプリ埋め込み）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>導入のしやすさ</th>
+              <td>HTML・CSS・Liquidの知識が必要</td>
+              <td><strong>完全ノーコード</strong>（テーマエディタ上で完結）</td>
+            </tr>
+            <tr>
+              <th>テーマアップデート耐性</th>
+              <td>更新時にコードが消えたり崩れたりしやすい</td>
+              <td><strong>テーマ更新の影響を受けにくい</strong>（App Embed）</td>
+            </tr>
+            <tr>
+              <th>ページ別の表示制御</th>
+              <td>Liquidの条件分岐を都度書く必要がある</td>
+              <td><strong>トグルON/OFF＋特定handle指定</strong>で簡単制御</td>
+            </tr>
+            <tr>
+              <th>背景透過・デザイン変更</th>
+              <td>CSS修正のたびにプレビュー確認が必要</td>
+              <td><strong>スライダーでリアルタイム調整</strong>（不透明度0%〜100%）</td>
+            </tr>
+            <tr>
+              <th>料金・テスト環境</th>
+              <td>制作・保守の工数コストが発生</td>
+              <td><strong>開発ストア無料</strong> ／ 本番14日間無料（月額$5・年額$50）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. ノーコードで追従ボタンを設置する4ステップ</h2>
+      <p>
+        <a href="https://apps.shopify.com/message-1?locale=ja&utm_source=guide_ja&utm_medium=inline" target="_blank" rel="noopener" class="spec-link">Floating Banner</a> を使えば、最短3分ほどでストアに追従バナーを公開できます。
+      </p>
+
+      <ol class="guide-steps">
+        <li>
+          <h3>ステップ1：Shopify App Store からアプリをインストール</h3>
+          <p>
+            Shopify App Store から「Floating Banner」をインストールします。<strong>Shopifyの開発ストアでは無料</strong>で利用できるため、ストア構築中やクライアント様への提案段階でも費用をかけずにテストできます。本番ストアも最初の14日間は完全無料トライアルです。
+          </p>
+        </li>
+        <li>
+          <h3>ステップ2：テーマエディタの「アプリの埋め込み」をONにする</h3>
+          <p>
+            Shopify管理画面の <code>オンラインストア &gt; テーマ &gt; カスタマイズ</code> を開き、左側メニューの「アプリの埋め込み（App embeds）」アイコンから <strong>Floating Banner</strong> をONに切り替えます。
+          </p>
+        </li>
+        <li>
+          <h3>ステップ3：アイコン画像・リンクURL・スタイルを設定</h3>
+          <p>
+            公式ガイドラインに沿って用意したLINEやInstagramのアイコン画像をアップロードし、友だち追加URLやプロフィールURLを設定します。テキストを添えて「LINE登録で10%OFFクーポン」のように訴求するのも効果的です。
+          </p>
+        </li>
+        <li>
+          <h3>ステップ4：表示位置・表示ページを選んで保存</h3>
+          <p>
+            画面の「右下」または「左下」を選び、表示させたいページタイプ（ホームページ、商品ページ、コレクション、カート、ブログ等）をトグルで選択して保存すれば公開完了です。
+          </p>
+        </li>
+      </ol>
+
+      <h2>3. ブランドの世界観を壊さない「2つの実践テクニック」</h2>
+
+      <h3>① 背景の不透明度を「0%」にしてアイコンだけ浮かせる</h3>
+      <p>
+        一般的なお知らせバナーは四角い枠が目立ちすぎてしまい、アパレルやD2Cブランドの世界観を損ねることがあります。Floating Bannerでは<strong>「レイアウト：画像のみ」＋「背景の不透明度：0%」</strong>に設定することで、四角い背景枠を完全に消去し、透過PNGのLINEアイコンやショップのマスコットキャラクターだけを自然に浮かせることができます。
+      </p>
+
+      <h3>② 特定ページ（handle）指定で購入導線を邪魔しない</h3>
+      <p>
+        「特定のキャンペーン商品ページだけでクーポンバナーを出したい」「お問い合わせページや特定のLPではバナーを隠したい」といった場合も、ページのURLハンドル（<code>handle</code>）を指定してピンポイントに表示・除外ができます。カート付近での離脱を防ぎつつ、コンバージョン率を高めたいストアにおすすめです。
+      </p>
+
+      <!-- CTA カード -->
+      <div class="guide-cta-box">
+        <img src="../../1.png" alt="Floating Banner" class="cat-img" style="width: 68px; height: 54px; margin: 0 auto 12px;">
+        <h2>まずはライブデモ＆無料でお試しください</h2>
+        <p>
+          <strong>開発ストアは無料</strong>、本番ストアは<strong>14日間無料トライアル</strong>付き（月額$5 / 年額$50）。トップページでは実際の設定画面を動かしながらライブデモを体験できます。
+        </p>
+        <div class="guide-cta-actions">
+          <a href="https://apps.shopify.com/message-1?locale=ja&utm_source=guide_ja&utm_medium=bottom_cta" class="cta-btn"
+            target="_blank" rel="noopener">
+            無料で「Floating Banner」を試す →
+          </a>
+          <a href="../../" class="cta-btn cta-teal">
+            トップページでライブデモを触る
+          </a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+</body>
+
+</html>

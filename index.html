@@ -17,6 +17,9 @@
   <meta name="description"
     content="テキストも画像もリンクも自由に配置できるShopify用フローティングバナー（追従バナー）アプリ「Floating Banner」。ノーコードで背景透過やページ別（handle）表示に対応。14日間無料トライアル・開発ストアは無料、月額$5（年額$50）。">
   <link rel="canonical" href="https://banner.nijineco.jp/">
+  <link rel="alternate" hreflang="ja" href="https://banner.nijineco.jp/">
+  <link rel="alternate" hreflang="en" href="https://banner.nijineco.jp/en/">
+  <link rel="alternate" hreflang="x-default" href="https://banner.nijineco.jp/en/">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="1.png">
@@ -31,6 +34,7 @@
   <meta property="og:image" content="https://banner.nijineco.jp/ogp.png">
   <meta property="og:site_name" content="Floating Banner">
   <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Floating Banner - バナーを自由に配置！ | 14日間無料・開発ストア無料 | Shopifyアプリ">
   <meta name="twitter:description"
@@ -46,6 +50,7 @@
         "@type": "SoftwareApplication",
         "name": "Floating Banner",
         "alternateName": "Floating Banner - message",
+        "inLanguage": "ja",
         "operatingSystem": "Shopify",
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Shopify App / E-Commerce Marketing",
@@ -90,6 +95,7 @@
       },
       {
         "@type": "FAQPage",
+        "inLanguage": "ja",
         "mainEntity": [
           {
             "@type": "Question",
@@ -145,11 +151,10 @@
   }
   </script>
 
-  <!-- Rounded Mplus 1c (Bold: 700) の読み込み -->
-  <link href="https://fonts.googleapis.com/earlyaccess/roundedmplus1c.css" rel="stylesheet" />
+  <!-- M PLUS Rounded 1c の読み込み -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
@@ -161,11 +166,15 @@
   <!-- Header -->
   <header class="lp-header">
     <div class="container lp-header-inner">
-      <div class="app-brand">
-        <img src="1.png" alt="Floating Banner" class="cat-img" style="width: 42px; height: 34px;">
-        <span>Floating Banner <small style="font-weight:500; color:#475569;">message</small></span>
-      </div>
+      <a href="#top" class="app-brand">
+        <img src="1.png" alt="Floating Banner" class="cat-img" style="width: 40px; height: 32px;">
+        <span>Floating Banner <small class="brand-sub">message</small></span>
+      </a>
       <div class="header-right">
+        <nav class="lang-switch" aria-label="言語切替">
+          <a href="./" class="lang-btn is-active" aria-current="page" hreflang="ja" lang="ja">JP</a>
+          <a href="en/" class="lang-btn" hreflang="en" lang="en">EN</a>
+        </nav>
         <span class="trial-pill">🎁 14日間無料 / 開発ストア無料</span>
         <a href="https://apps.shopify.com/message-1?locale=ja&utm_source=lp&utm_medium=header" class="cta-btn"
           target="_blank" rel="noopener">
@@ -174,6 +183,8 @@
       </div>
     </div>
   </header>
+
+  <main id="top">
 
   <!-- ==========================================
        SECTION 1: バナーを自由に配置！（画像1の世界観）
@@ -798,6 +809,18 @@
           </table>
         </div>
       </div>
+
+      <!-- 活用ガイド内部リンク -->
+      <div class="guide-link-card">
+        <div class="guide-link-card-text">
+          <span class="guide-link-badge">📖 活用ガイド</span>
+          <h3>Shopifyの画面右下にLINE・Instagram追従ボタンをノーコードで設置する方法</h3>
+          <p>Liquid直書きとの比較、背景透過（不透明度0%）の設定方法、特定handleでの表示制御まで分かりやすく解説しています。</p>
+        </div>
+        <a href="guides/shopify-line-floating-button/" class="cta-btn cta-teal">
+          ガイドを読む →
+        </a>
+      </div>
     </div>
   </section>
 
@@ -819,6 +842,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ページ右下に追従する実物バナー（ファーストビューの設定カードとリアルタイム連動） -->
   <a href="https://apps.shopify.com/message-1?locale=ja&utm_source=lp&utm_medium=live_floating_banner" target="_blank"
